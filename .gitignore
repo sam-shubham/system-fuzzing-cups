@@ -1,0 +1,31 @@
+# AFL output
+output/
+
+# crash artifacts
+crashes/*
+!crashes/.keep
+
+# compiled binaries
+harness/fuzz_pdftoraster
+
+# temporary files
+*.o
+*.out
+*.log
+*.tmp
+
+# editor junk
+.vscode/
+.idea/
+*.swp
+
+# system files
+.DS_Store
+Thumbs.db
+
+# environment files
+fuzz_env.sh
+
+# large corpus files
+corpus/malformed/*
+!corpus/malformed/.keep
